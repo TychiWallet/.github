@@ -34,7 +34,6 @@ Our main open-source repo is [**agent-finance**](https://github.com/TychiWallet/
 | --- | --- |
 | [**agent-finance**](https://github.com/TychiWallet/agent-finance) | **Main repo** — TypeScript SDK + MCP server. Financial home AI agents run on. |
 | [**tyi-mcp**](https://github.com/TychiWallet/tyi-mcp) | Legacy agent-native MCP for Tychi self-custody wallet — onboard, create, import, and policy-gated `tyi_chat`. |
-| [**tyi-sui-mcp**](https://github.com/TychiWallet/tyi-sui-mcp) | Agentic wallet layer for Sui — hold and move money without surrendering custody to models or hosts. |
 | [**ugf-mcp**](https://github.com/TychiWallet/ugf-mcp) | MCP for gasless cross-chain transactions — pay with stablecoins or native EVM coins across EVM, Solana, and Sui. |
 | [**ugf-sdk-v2**](https://github.com/TychiWallet/ugf-sdk-v2) | Execution layer for remote transactions — act on any blockchain without each chain's gas token. |
 | [**ugf-testnet-js**](https://github.com/TychiWallet/ugf-testnet-js) | UGF testnet SDK — gasless transactions on Base Sepolia. Pay gas in TYI mock USD. |
